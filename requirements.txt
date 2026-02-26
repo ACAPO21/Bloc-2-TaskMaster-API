@@ -1,0 +1,16 @@
+# Framework Core
+fastapi==0.109.0
+uvicorn==0.27.0
+
+# Sécurité & Données (C2.2.3)
+python-jose[cryptography]==3.3.0  # Pour les tokens JWT (Authentification)
+passlib[bcrypt]==1.7.4            # Pour le hachage des mots de passe
+python-multipart==0.0.7           # Pour gérer les formulaires de login
+
+# Base de données & Validation
+sqlalchemy==2.0.25                # ORM pour la base de données
+pydantic==2.5.3                   # Validation des données entrantes
+
+# Tests & Qualité (C2.2.2)
+pytest==7.4.4
+httpx==0.26.0                     # Client pour tester l'API
